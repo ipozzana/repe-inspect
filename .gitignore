@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# IDE
+.idea/
+CLAUDE.local.md
+
+# Secrets (API keys, Hugging Face token)
+.env
