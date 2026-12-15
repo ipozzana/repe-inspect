@@ -1,14 +1,18 @@
 [project]
 name = "repe-inspect"
 version = "0.1.0"
-description = "Add your description here"
+description = "Reproducing results from Representation Engineering (Zou et al., 2023) with Inspect"
 readme = "README.md"
 authors = [
     { name = "iacopo", email = "30738582+ipozzana@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "accelerate>=1.16.0",
+    "inspect-ai>=0.3.297",
+    "numpy>=2.5.5",
     "torch>=2.14.1",
+    "transformers>=5.27.1",
 ]
 
 [project.scripts]
